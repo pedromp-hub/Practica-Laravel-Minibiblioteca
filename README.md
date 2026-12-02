@@ -33,3 +33,21 @@
 
 
 /*---------------------------- Usuarios -------------------------*/
+
+1º Añadir a la migración de users el campo role (cadena de 20, valor por defecto lector) y
+inclúirlo en #[Fillable] del modelo User. <br>
+
+![alt text](img/{14A487AB-389F-43D5-8C22-5CEB20DA8FB3}.png)
+![alt text](img/{52FB33F5-DD2B-4C6E-A337-BDE85D51265A}.png)
+
+(Actualizamos la migración)
+![alt text](img/{38D0AAF9-44A7-4AF1-9631-14B231D70D34}.png)
+
+2º Crear AdminUserSeeder. Debe leer nombre, email y contraseña del .env y crear un usuario con
+role = admin. Llámalo desde DatabaseSeeder.
+
+![alt text](img/{FA52D6A0-8818-45DC-8638-D1D22049D3D7}.png)
+![alt text](img/{B245BC5F-7DDA-4EFA-877C-59E1429667AF}.png)
+![alt text](img/{D802556F-233D-48E6-9C2A-A7217902709E}.png)
+![alt text](img/{A2D64A47-E859-4BD5-9FD9-50398ED36794}.png)
+![alt text](img/{6E02B439-0EBF-47E1-9BBC-422BA4E60E61}.png)
