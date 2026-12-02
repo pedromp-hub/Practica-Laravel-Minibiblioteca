@@ -24,5 +24,8 @@
 ![alt text](img/{B8E2082E-089B-401E-98ED-4B8968A7AA45}.png)
 
 5º Corregir los permisos (chown / chmod) y comprueba que ves la página en el navegador (La página de Laravel): <br>
-![alt text](img/{5ADB186A-B1A7-473A-BD28-C7F204C27361}.png)
-![alt text](img/{677B627B-01B4-496C-9B16-D616B8F62F75}.png)
+![alt text](img/{F38034EF-50A5-47A0-9C68-28A5807EED93}.png)
+![alt text](img/{83534CB0-53D4-49A3-9006-EEF85EF3B4ED}.png)
+
+(Para poder ver la página laravel tendremos que cambiar temporalmente en .env lo siguiente) <br>
+![alt text](img/{3157B46F-3649-4CB6-9E60-166195241F48}.png)
