@@ -51,3 +51,9 @@ role = admin. Llámalo desde DatabaseSeeder.
 ![alt text](img/{D802556F-233D-48E6-9C2A-A7217902709E}.png)
 ![alt text](img/{A2D64A47-E859-4BD5-9FD9-50398ED36794}.png)
 ![alt text](img/{6E02B439-0EBF-47E1-9BBC-422BA4E60E61}.png)
+
+3º Desactivar registro, recuperación y verificación:
+![alt text](img/{D390CC68-1699-4570-8913-4DB2035457E8}.png)
+
+4º Redireccionar tras el login hacia /admin:
+![alt text](img/{E0D83F2D-2C8E-44F1-BC0D-240710FBC591}.png)
